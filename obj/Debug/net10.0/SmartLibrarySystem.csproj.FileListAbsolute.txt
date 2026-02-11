@@ -1,0 +1,14 @@
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\bin\Debug\net10.0\SmartLibrarySystem.exe
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\bin\Debug\net10.0\SmartLibrarySystem.deps.json
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\bin\Debug\net10.0\SmartLibrarySystem.runtimeconfig.json
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\bin\Debug\net10.0\SmartLibrarySystem.dll
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\bin\Debug\net10.0\SmartLibrarySystem.pdb
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\SmartLibrarySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\SmartLibrarySystem.AssemblyInfoInputs.cache
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\SmartLibrarySystem.AssemblyInfo.cs
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\SmartLibrarySystem.csproj.CoreCompileInputs.cache
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\SmartLibrarySystem.dll
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\refint\SmartLibrarySystem.dll
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\SmartLibrarySystem.pdb
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\SmartLibrarySystem.genruntimeconfig.cache
+C:\Users\user\RiderProjects\SmartLibrarySystem\SmartLibrarySystem\obj\Debug\net10.0\ref\SmartLibrarySystem.dll
